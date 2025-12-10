@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | ERU TUMANGGOR</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-primary: #000000;
+            --color-secondary: #FFFFFF;
+            --color-accent: #FFD700;
+            --color-text-light: #E0E0E0;
+            --font-main: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--color-primary);
+            color: var(--color-text-light);
+            font-family: var(--font-main);
+            margin: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            color: var(--color-secondary);
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 0.5em;
+        }
+
+        h1 {
+            font-size: 4em;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 2.5em;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4em 0;
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.95);
+            padding: 1em 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        nav a {
+            color: var(--color-text-light);
+            text-decoration: none;
+            margin: 0 1.5em;
+            font-weight: 500;
+            transition: color 0.3s;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: var(--color-accent);
+        }
+
+        #home {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-text p {
+            font-size: 1.5em;
+            color: var(--color-accent);
+            margin-bottom: 3em;
+        }
+
+        .btn-cta {
+            background-color: var(--color-accent);
+            color: var(--color-primary);
+            padding: 1em 3em;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: background-color 0.3s, transform 0.2s;
+            text-transform: uppercase;
+        }
+
+        .btn-cta:hover {
+            background-color: var(--color-secondary);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5em;
+            margin-top: 3em;
+        }
+
+        .project-item {
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: box-shadow 0.3s, transform 0.3s;
+            text-align: center;
+        }
+
+        .project-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.15);
+        }
+
+        .project-item img,
+        .project-item video {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-details {
+            padding: 1.5em;
+        }
+
+        .project-details h3 {
+            font-size: 1.8em;
+            color: var(--color-secondary);
+        }
+
+        .divider {
+            height: 1px;
+            width: 40%;
+            background-color: var(--color-accent);
+            margin: 3em auto;
+            opacity: 0.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3em 0;
+            border-top: 1px solid #333;
+            margin-top: 3em;
+        }
+
+        .contact-links a {
+            color: var(--color-accent);
+            text-decoration: none;
+            margin: 0 1.5em;
+            font-size: 1.1em;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container" style="padding: 0.5em 0;">
+        <nav style="text-align: center;">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section id="home">
+    <div class="container hero-text">
+        <img src="m.jpg" alt="Profile Picture"
+             style="width:330px; height:330px; border-radius:50%; object-fit:cover; border:4px solid var(--color-accent); margin-bottom:1.5em;">
+
+        <h1>ERU TUMANGGOR</h1>
+        <p>IoT ENGINEERING & EMBEDDED SYSTEM | WEB DEVELOPER | COMPUTER NETWORKING | CLOUD COMPUTING</p>
+        <a href="#portfolio" class="btn-cta">VIEW MY WORK</a>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="about" class="container">
+    <h2>ABOUT ME</h2>
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 3em; font-size: 1.1em;">
+        Hello! I am Eru Tumanggor, I am a Diploma 3 Computer Technology student at the Del Institute of Technology with a specialization in IoT Engineering, Embedded Systems, Cloud Computing, Web Development, and Computer Networks. I am very happy to be able to study at the Del Institute of Technology because it is not only learning that is honed for us but the most important character.
+    </p>
+</section>
+
+<div class="divider"></div>
+
+<section id="portfolio" class="container">
+    <h2>SELECTED PROJECTS</h2>
+
+    <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <div class="project-item">
+            <img src="2.jpg" alt="Project 1">
+            <div class="project-details">
+                <h3>01. IoT Air Quality Monitoring</h3>
+                <p>ESP32-based system measuring temperature, humidity, gas levels, and dust concentration. Sends data to Blynk & Google Spreadsheet in real time.</p>
+            </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-item">
+            <img src="gamb3.png" alt="Project 2">
+            <div class="project-details">
+                <h3>02. Android-Based Chess Game</h3>
+                <p>A simple Android chess game with clean UI, smooth interaction, and basic chess rules. Designed to strengthen logic and mobile UI development skills.</p>
+            </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-item">
+            <img src="ta.jpg" alt="Project 3">
+            <div class="project-details">
+                <h3>03. IoT Smart Walking Stick</h3>
+                <p>Smart walking stick using ultrasonic, LDR, water level, MPU posture monitoring, and GPS tracking with real-time IoT alerts.</p>
+            </div>
+        </div>
+
+        <!-- PROJECT 4 — Web Sekolah -->
+        <div class="project-item">
+            <img src="Screenshot 2025-10-13 144857.png" alt="Project 4">
+            <div class="project-details">
+                <h3>04. Web Sekolah</h3>
+                <p>A modern school website for academic information, announcements, and student data management with responsive UI and structured navigation.</p>
+            </div>
+        </div>
+
+        <!-- PROJECT 6 — Miniature Automatic Clothesline -->
+        <div class="project-item">
+            <video controls muted loop>
+                <source src="v1.mp4" type="video/mp4">
+            </video>
+            <div class="project-details">
+                <h3>06. Miniature Automatic Clothesline</h3>
+                <p>A miniature clothesline system using sensors to detect sunlight and rain, automatically retracting or extending the line. Built using microcontroller automation, sensor integration, and motor control.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="contact" class="container" style="text-align:center;">
+    <h2>LET'S CONNECT</h2>
+    <p style="font-size:1.1em;">I am available for IoT projects, embedded system development, networking setup, and web development collaborations.</p>
+
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=erutumanggor63@gmail.com"
+       class="btn-cta" style="margin-top:2em;">SEND ME AN EMAIL</a>
+
+    <div style="margin-top:3em; font-size:0.9em;">
+        <p>or find me on:</p>
+        <div class="contact-links">
+            <a href="https://www.linkedin.com/in/eru-tumanggor-288513348/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/erutumanggor1" target="_blank">GitHub</a>
+            <a href="https://www.instagram.com/eru_tumanggor/" target="_blank">Instagram</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container" style="padding:1em 0;">
+        <p>&copy; 2025 ERU TUMANGGOR. IoT | Embedded System | Networking | Cloud Computing.</p>
+    </div>
+</footer>
+
+</body>
+</html>
